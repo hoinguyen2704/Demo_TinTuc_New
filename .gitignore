@@ -1,0 +1,48 @@
+# Spring Boot / Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+*.log
+*.pid
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# React / Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+build/
+dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Local properties
+*.properties.local
+application-local.properties
